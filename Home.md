@@ -1,3 +1,4 @@
+<p><a href="Home"><strong>Home</strong></a></p>
 # Introduction to SASS
 
 Welcome to the sass-test demo project!
